@@ -6,7 +6,6 @@ _COLORS: dict[str, tuple[int, int, int]] = {
     "up": (255, 255, 0),
     "left": (255, 0, 255),
     "right": (0, 255, 255),
-    "closed": (255, 128, 0),
     "pinch": (0, 255, 128),
     "power_pinch": (0, 165, 255),
     "none": (128, 128, 128),
@@ -30,15 +29,11 @@ def _primary_text(state: GestureState) -> str:
             f"FIST / DOWN (ext={debug['extended_count']}, "
             f"wrist={debug['wrist_dist']:.3f})"
         )
-    if primary in ("up", "left"):
+    if primary in ("up", "right", "left"):
         return (
             f"{primary.upper()} (spread={debug['spread']:.3f}, "
             f"angle={debug['angle']:.0f})"
         )
-    if primary == "right":
-        return f"RIGHT / THUMBS UP (ext={debug['extended_count']})"
-    if primary == "closed":
-        return f"CLOSED HAND (spread={debug['spread']:.3f})"
     if primary == "pinch":
         return f"PINCH / JUMP (ext={debug['extended_count']})"
     if primary == "power_pinch":

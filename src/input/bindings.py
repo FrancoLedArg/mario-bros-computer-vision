@@ -16,6 +16,6 @@ LEFT_BINDINGS: dict[str, KeyBinding] = {
 }
 
 RIGHT_BINDINGS: dict[str, KeyBinding] = {
-    "pinch": KeyBinding(frozenset({"z"}), mode="tap"),
-    "power_pinch": KeyBinding(frozenset({"z", "x"}), mode="tap"),
+    "pinch": KeyBinding(frozenset({"x"}), mode="tap"),
+    "power_pinch": KeyBinding(frozenset({"x", "z"}), mode="tap"),
 }
