@@ -89,7 +89,8 @@ snapshots/
 *.mov
 *.wmv
 
-# ML artifacts (custom training outputs; keep committed MediaPipe models)
+# ML artifacts (download MediaPipe models locally; see README)
+models/
 checkpoints/
 runs/
 wandb/
